@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noor ul Huda Qadri</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, warm, a strategist who thinks in ideas, shows the work
+   IDEA: a pinned moodboard / strategy wall: real posts fanned out, a brief card beside each campaign
+   PICTURE: a fan of four real posts, one from each brand, tilted like prints on a board
+   COLOUR and TYPE: hot pink field, plum ink, butter accent; Syne for titles, DM Sans for text
+   LAYOUT: pink hero band, client strip, four case studies (brief left, swipeable posts right), approach, contact */
+:root{color-scheme:light dark;
+  --bg:light-dark(#fffaf6,#140e14);--ink:light-dark(#1e1222,#f6eef3);--soft:light-dark(#6a5a6e,#bba9bf);
+  --pink:#ff4d8d;--pinkInk:#1e1222;--butter:light-dark(#ffe27a,#ffd84d);--card:light-dark(#ffffff,#1f1720);--line:light-dark(#eadfe6,#33283a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Syne,system-ui,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+h3{font-size:22px;font-weight:700}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(40px,6vw,96px) max(5vw,16px)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:var(--pink);color:var(--pinkInk)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;padding:12px max(5vw,16px)}
+nav .me{font-family:Syne;font-weight:800;font-size:18px;text-decoration:none;margin-right:auto}
+nav a.l{text-decoration:none;font-weight:500;padding:8px 2px}
+nav a.l:hover,nav a.l:focus-visible{text-decoration:underline;text-underline-offset:4px}
+nav .cta{background:var(--pinkInk);color:#fff;border-radius:99px;padding:9px 18px;text-decoration:none;font-weight:700}
+
+/* hero */
+.hero{background:var(--pink);color:var(--pinkInk);padding-top:clamp(24px,4vw,56px);padding-bottom:clamp(56px,7vw,110px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero .role{display:inline-block;background:var(--pinkInk);color:#fff;border-radius:99px;padding:6px 14px;font-weight:700;font-size:14px}
+.hero h1{font-size:clamp(46px,7.4vw,98px);font-weight:800;margin:18px 0 20px;letter-spacing:-.02em}
+.hero p.lead{font-size:clamp(18px,1.7vw,21px);max-width:34ch;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;font-weight:700;text-decoration:none;border:2px solid var(--pinkInk)}
+.btn.solid{background:var(--pinkInk);color:#fff}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--butter);outline-offset:3px}
+.fan{position:relative;aspect-ratio:1/1.02;max-width:560px;width:100%;justify-self:center}
+.fan img{position:absolute;width:47%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 22px 40px -18px rgba(40,0,20,.55),0 0 0 6px #fff;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.fan img:nth-child(1){left:2%;top:14%;transform:rotate(-11deg)}
+.fan img:nth-child(2){left:26%;top:2%;transform:rotate(-3deg);z-index:2}
+.fan img:nth-child(3){left:50%;top:10%;transform:rotate(7deg);z-index:3}
+.fan img:nth-child(4){left:30%;top:46%;transform:rotate(3deg);z-index:4;width:44%}
+.fan:hover img:nth-child(1){transform:rotate(-15deg) translate(-12px,4px)}
+.fan:hover img:nth-child(3){transform:rotate(11deg) translate(12px,0)}
+.fan:hover img:nth-child(4){transform:rotate(0) translateY(10px)}
+.pin{position:absolute;z-index:6;width:18px;height:18px;border-radius:50%;background:var(--butter);box-shadow:0 3px 0 rgba(0,0,0,.25)}
+
+/* clients */
+.clients{border-bottom:1px solid var(--line);padding-block:26px}
+.clients .wrap{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:center}
+.clients span{color:var(--soft);font-size:14px}
+.clients b{font-family:Syne;font-size:18px;font-weight:700}
+
+/* cases */
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(32px,5vw,64px)}
+.intro p{margin:0;color:var(--soft);max-width:52ch}
+.case{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:clamp(24px,4vw,56px);padding-block:clamp(36px,5vw,64px);border-top:1px solid var(--line)}
+.brief{align-self:start;position:sticky;top:88px}
+.tag{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700}
+.tag i{width:14px;height:14px;border-radius:4px;background:var(--c)}
+.brief h3{font-size:clamp(26px,2.6vw,34px);margin:12px 0 6px}
+.brief .sub{color:var(--soft);margin:0 0 18px}
+.brief dl{margin:0;display:grid;gap:14px}
+.brief dt{font-weight:700;font-size:14px;color:var(--c2)}
+.brief dd{margin:2px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.chips span{border:1.5px solid var(--line);border-radius:99px;padding:4px 12px;font-size:14px}
+.gal{position:relative}
+.ban{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;margin:4px 0 16px;border-radius:14px}
+.ban img{width:100%;aspect-ratio:2.4/1;object-fit:cover;border-radius:14px;box-shadow:0 14px 30px -18px rgba(30,0,20,.5)}
+.logos{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;margin:4px 0 16px}
+.logos button{padding:0;border:0;background:#4d1427;border-radius:14px;cursor:zoom-in;position:relative;overflow:hidden;box-shadow:0 14px 30px -18px rgba(30,0,20,.5)}
+.logos img{width:100%;aspect-ratio:1.4/1;object-fit:cover}
+.logos button:last-child img{aspect-ratio:1/1}
+.logos span{position:absolute;left:12px;bottom:10px;color:#f6eef3;font-size:13px;opacity:.85}
+@media(max-width:600px){.logos{grid-template-columns:minmax(0,1fr)}.logos button:last-child img{aspect-ratio:1.4/1}}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 4px 18px;scrollbar-width:thin}
+.track button{flex:0 0 clamp(220px,30%,300px);scroll-snap-align:start;padding:0;border:0;background:none;cursor:zoom-in;border-radius:14px}
+.track img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;box-shadow:0 14px 30px -18px rgba(30,0,20,.5)}
+.track figcaption{font-size:14px;color:var(--soft);text-align:left;padding:8px 2px 0}
+.ctrl{display:flex;gap:10px;align-items:center;margin-top:6px}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:2px solid var(--ink);background:none;color:var(--ink);font-size:20px;cursor:pointer}
+.ctrl button:hover{background:var(--ink);color:var(--bg)}
+.ctrl small{color:var(--soft);margin-left:6px}
+
+/* approach */
+.approach{background:var(--ink);color:var(--bg)}
+.approach .wrap>p{color:color-mix(in srgb,var(--bg) 72%,transparent);max-width:56ch;margin:16px 0 40px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.step{border-top:3px solid var(--pink);padding-top:16px}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{margin:0;color:color-mix(in srgb,var(--bg) 75%,transparent);font-size:15.5px}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:48px}
+.skills span{background:var(--butter);color:#1e1222;border-radius:99px;padding:7px 14px;font-weight:500;font-size:15px}
+
+/* about + contact */
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.about p{max-width:58ch}
+.contact{background:var(--pink);color:var(--pinkInk);border-radius:24px;padding:clamp(24px,4vw,44px);align-self:start}
+.contact h2{margin-bottom:12px}
+.contact ul{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.contact li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border-top:1.5px solid rgba(30,18,34,.25);padding-top:12px}
+.contact li b{font-size:14px}
+.blank{opacity:.7;font-style:italic}
+footer{padding:28px max(5vw,16px);color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+/* lightbox */
+#lb{position:fixed;inset:0;z-index:50;background:rgba(12,6,12,.9);display:none;align-items:center;justify-content:center;padding:56px 12px 24px}
+#lb.on{display:flex}
+#lb img{max-height:100%;max-width:min(92vw,720px);border-radius:12px;object-fit:contain}
+#lb button{position:absolute;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#1e1222;font-size:22px;cursor:pointer}
+#lbX{top:12px;right:12px}#lbP{left:12px;top:50%}#lbN{right:12px;top:50%}
+
+@media(max-width:900px){
+  .hero .wrap,.intro,.about .wrap{grid-template-columns:minmax(0,1fr)}
+  .case{grid-template-columns:minmax(0,1fr)}.brief{position:static}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fan{max-width:440px}
+}
+@media(max-width:600px){
+  nav a.l{display:none}
+  .steps{grid-template-columns:minmax(0,1fr)}
+  .track button{flex-basis:72%}
+  #lbP,#lbN{top:auto;bottom:16px}
+  #lb{padding-bottom:80px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="me" href="#top">Noor ul Huda Qadri</a>
+    <a class="l" href="#work">Work</a>
+    <a class="l" href="#approach">Approach</a>
+    <a class="l" href="#about">About</a>
+    <a class="cta" href="#contact">Let's talk</a>
+  </div>
+</nav>
+
+<header class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <span class="role">Creative Strategist</span>
+      <h1>Noor ul Huda Qadri</h1>
+      <p class="lead">I find the one feeling a brand should own, then turn it into content people stop for: launches, identities and social systems for cafés, interiors, tech, clinics and local service businesses.</p>
+      <div class="btns">
+        <a class="btn solid" href="#work">See the work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="fan" aria-label="A selection of posts from four brands">
+      <img src="img/sunday-5.jpg" alt="Sunday Coffee Co. cups held in arms">
+      <img src="img/preplo-3.jpg" alt="Preplo teaser: Your restaurant deserves more than just a POS">
+      <img src="img/alina-2.jpg" alt="Skin Clinic post: A subtle lift, naturally yours">
+      <img src="img/ruffnez-1.jpg" alt="RuffNez post: No surprises on your bill">
+      <span class="pin" style="left:48%;top:1%"></span>
+      <span class="pin" style="left:74%;top:9%"></span>
+      <span class="pin" style="left:13%;top:13%"></span>
+    </div>
+  </div>
+</header>
+
+<div class="clients band">
+  <div class="wrap">
+    <span>Brands I've worked on</span>
+    <b>Sunday Coffee Co.</b><b>Space Elements</b><b>Preplo</b><b>Skin Clinic by Prof. Dr. Alina</b><b>RuffNez Dumpsters</b>
+  </div>
+</div>
+
+<main>
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="intro">
+      <h2>Selected work</h2>
+      <p>Five very different businesses, one way of working: start from what the audience already feels, give the brand a clear role in that moment, and build a feed that repeats the idea in many voices. Tap any post to see it full size.</p>
+    </div>
+    <div id="cases"></div>
+  </div>
+</section>
+
+<section class="approach band" id="approach">
+  <div class="wrap">
+    <h2>How I work</h2>
+    <p>Strategy that stops at a slide deck isn't finished. I take each idea all the way to the post, the caption and the grid.</p>
+    <div class="steps">
+      <div class="step"><h3>Listen</h3><p>Audience, market and competitors first. What does a restaurant owner, a clinic patient or a homeowner actually worry about?</p></div>
+      <div class="step"><h3>Find the tension</h3><p>The gap between what people want and what they get: hidden fees, fear of overdone results, software that eats your evenings.</p></div>
+      <div class="step"><h3>Build the idea</h3><p>One clear position, a visual system and content pillars that let the idea show up in many formats without losing itself.</p></div>
+      <div class="step"><h3>Make it travel</h3><p>Hooks, formats and sequencing (teasers, education, proof, conversion) so the feed works as a campaign, not as one-offs.</p></div>
+    </div>
+    <div class="skills">
+      <span>Brand positioning</span><span>Campaign concepts</span><span>Launch strategy</span><span>Content pillars</span><span>Social media strategy</span><span>Copywriting &amp; hooks</span><span>Art direction</span><span>Visual systems</span><span>Local &amp; service marketing</span><span>B2B / SaaS messaging</span>
+    </div>
+  </div>
+</section>
+
+<section class="about band" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About me</h2>
+      <p>I'm Noor ul Huda Qadri, a creative strategist who sits between the brief and the design file. I've built brand worlds and social content for a coffee brand launch, a woodwork and interiors studio, a restaurant tech product, an aesthetics clinic in Nawabshah and a family-owned dumpster company in Texas.</p>
+      <p>What ties it together: I care about why someone should stop scrolling, and I write and direct the work so the answer is obvious in under a second. Whether the brand is playful, premium or no-nonsense, I adapt the voice and keep the strategy sharp.</p>
+    </div>
+    <div class="contact" id="contact">
+      <h2>Let's make something people stop for.</h2>
+      <p style="margin:0">Open to brand, launch and social strategy projects, freelance or full-time.</p>
+      <ul>
+        <li><b>Email</b><a href="mailto:kairnmedia@gmail.com" style="overflow-wrap:anywhere;font-weight:700">kairnmedia@gmail.com</a></li>
+        <li><b>LinkedIn</b><a href="https://www.linkedin.com/in/noorulhudaqadri" style="overflow-wrap:anywhere;font-weight:700">linkedin.com/in/noorulhudaqadri</a></li>
+        <li><b>Instagram</b><a href="https://www.instagram.com/kairnmedia" style="overflow-wrap:anywhere;font-weight:700">@kairnmedia</a></li>
+        <li><b>Based in</b><span>Pakistan · working worldwide</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Noor ul Huda Qadri</span><span>kairnmedia@gmail.com · <a href="https://www.linkedin.com/in/noorulhudaqadri">LinkedIn</a> · <a href="https://www.instagram.com/kairnmedia">Instagram</a></span></div></footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Post preview">
+  <img id="lbI" alt="">
+  <button id="lbX" aria-label="Close">×</button>
+  <button id="lbP" aria-label="Previous post">‹</button>
+  <button id="lbN" aria-label="Next post">›</button>
+</div>
+
+<script>
+{
+const cases=[
+ {id:'sunday',name:'Sunday Coffee Co.',c:'#0a3aa8',c2:'light-dark(#0a3aa8,#8fb0ff)',sector:'Café brand · Launch',
+  title:'A coffee brand that feels like a day off',
+  sub:'Brand world and launch content for a new coffee company, est. 2026.',
+  brief:'Introduce a new coffee brand in a crowded café scene and give people a reason to pick it beyond taste.',
+  insight:'People don\'t just buy coffee, they buy a pause. "Sunday" is the slow, no-plans feeling everyone wants on a weekday.',
+  idea:'Own the Sunday mood. A cheerful bubbly wordmark, one cobalt-and-cream system and a feed that mixes product, craft, lifestyle and humour, like "Do Not Disturb: busy finding peace in every sip".',
+  tags:['Brand positioning','Visual system','Launch feed','Copywriting'],
+  posts:['Wordmark reveal','Hero cup on beans','"Brew Brew Brew" type post','Lifestyle: cup in hand','Brand-blue lifestyle shot','Product: Iced latte','Craft: our love language','Humour: Do Not Disturb','Doodle texture post']},
+ {id:'space',name:'Space Elements',c:'#8a5a32',c2:'light-dark(#7a4b26,#e0b48a)',sector:'Woodwork & interiors · Brand',
+  title:'Selling craft before selling furniture',
+  sub:'Brand content for a woodwork and interiors studio.',
+  brief:'Position a woodwork and interiors brand as premium and considered, not just another furniture seller.',
+  insight:'People pay more when they can feel the care that went into a piece. Craft is invisible unless you show it up close.',
+  idea:'Let the material do the talking: macro shots of grain, joints and warm light, with quiet, minimal lines like "Details Matter.", "Every space needs wood" and "Hand finished surfaces". A restrained wood-and-sand palette keeps every post calm and premium.',
+  tags:['Premium positioning','Art direction','Minimal copywriting','Brand mood'],
+  banner:'Brand banner: Space Elements dining room',
+  posts:['Craft: Details Matter','Statement: Every space needs wood','Process: hand finished surfaces','Promise: your home reimagined']},
+ {id:'preplo',name:'Preplo',c:'#ff6a3d',c2:'light-dark(#d9481c,#ff8a63)',sector:'Restaurant tech · B2B launch',
+  title:'Selling software to people who\'d rather be on the floor',
+  sub:'Pre-launch and launch content for a restaurant POS and owner app.',
+  brief:'Build awareness for a new restaurant POS before launch and make owners curious enough to switch.',
+  insight:'Owners don\'t want "a POS". They want control of their restaurant without being chained to the counter.',
+  idea:'A clear story arc: tease ("something better is coming"), name the everyday pain (disconnected operations, lost paper tickets), educate ("5 signs you need a better POS"), then show the payoff in a relatable POV format: your restaurant, in your pocket.',
+  tags:['Launch sequencing','B2B messaging','Problem-led content','Teaser campaign'],
+  posts:['Education: 5 signs','POV: restaurant owner in 2026','Teaser: something better is coming','Problem: operations aren\'t connected','Pain point: paper tickets lost again?']},
+ {id:'alina',name:'Skin Clinic by Prof. Dr. Alina',c:'#6b1534',c2:'light-dark(#7d1a3d,#f39ab8)',sector:'Aesthetics clinic · Local',
+  title:'Trust first, then the booking',
+  sub:'Logo design, brand identity and social content for a skin and aesthetics clinic in Nawabshah.',
+  brief:'Give a specialist clinic an identity of its own, help it get found locally and turn interest into consultations.',
+  insight:'New patients search by place and fear looking "done". They need to find you, understand the treatment and feel it will still look like them.',
+  idea:'Start with the identity: a symmetrical mark of flowing, continuous lines that feels calm, balanced and caring, set on a deep plum with soft cream. Then carry it into a feed that answers the search directly ("Looking for a skin clinic in Nawabshah?"), explains treatments clearly (benefits of microneedling) and promises natural results with a clear "Book your consultation" call to action.',
+  tags:['Logo design','Brand identity','Local discovery','Treatment education','Conversion copy'],
+  brand:[['logo-1','Logo: full lockup'],['logo-2','Logo: the mark']],
+  posts:['Local search hook: Nawabshah','Natural results + booking CTA','Education: microneedling benefits']},
+ {id:'ruffnez',name:'RuffNez Dumpsters',c:'#b8995e',c2:'light-dark(#8a6d34,#d9bc82)',sector:'Local service · Pflugerville, Texas',
+  title:'Making a commodity service a name you trust',
+  sub:'Social content for a family-owned dumpster and hauling company.',
+  brief:'Stand out in a service category where every competitor looks the same and customers expect hidden costs.',
+  insight:'The biggest fear isn\'t the job, it\'s the bill. And people trust a person more than a company.',
+  idea:'Lead with honesty and people: flat rates with the fees crossed out, the full range of jobs ("Hot tub in the way? We haul that too"), before-and-after proof, a simple three-step process that removes the hassle, content aimed at property managers ("Unit turnover? We got the can.") and the real crew: "When you call, you talk straight to Anthony."',
+  tags:['Positioning','Proof-led content','Audience targeting','Service messaging','Bold type system'],
+  posts:['Honest pricing: no surprises','Service range: hot tub removal','People: local trucks, local crew','Proof: patio out, new start','Process: 3 easy steps','Audience: property managers']}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const all=[];
+document.getElementById('cases').innerHTML=cases.map(k=>{
+  let ban='';
+  if(k.banner){const n=all.length;all.push({src:`img/${k.id}-banner.jpg`,alt:`${k.name}: ${k.banner}`});
+    ban=`<button class="ban" data-n="${n}" aria-label="Enlarge: ${esc(k.banner)}"><img loading="lazy" src="img/${k.id}-banner.jpg" alt="${esc(k.name+': '+k.banner)}"></button>`}
+  if(k.brand){ban+='<div class="logos">'+k.brand.map(([f,cap])=>{const n=all.length;all.push({src:`img/${k.id}-${f}.jpg`,alt:`${k.name}: ${cap}`});
+    return `<button data-n="${n}" aria-label="Enlarge: ${esc(cap)}"><img loading="lazy" src="img/${k.id}-${f}.jpg" alt="${esc(k.name+': '+cap)}"><span>${esc(cap)}</span></button>`}).join('')+'</div>'}
+  const figs=k.posts.map((p,i)=>{const n=all.length;all.push({src:`img/${k.id}-${i+1}.jpg`,alt:`${k.name}: ${p}`});
+    return `<button data-n="${n}" aria-label="Enlarge: ${esc(p)}"><figure style="margin:0"><img loading="lazy" src="img/${k.id}-${i+1}.jpg" alt="${esc(k.name+': '+p)}"><figcaption>${esc(p)}</figcaption></figure></button>`}).join('');
+  return `<article class="case" id="${k.id}" style="--c:${k.c};--c2:${k.c2}">
+    <div class="brief">
+      <span class="tag"><i></i>${esc(k.name)} · ${esc(k.sector)}</span>
+      <h3>${esc(k.title)}</h3>
+      <p class="sub">${esc(k.sub)}</p>
+      <dl><div><dt>The brief</dt><dd>${esc(k.brief)}</dd></div>
+      <div><dt>The insight</dt><dd>${esc(k.insight)}</dd></div>
+      <div><dt>The idea</dt><dd>${esc(k.idea)}</dd></div></dl>
+      <div class="chips">${k.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+    </div>
+    <div class="gal">${ban}
+      <div class="track" tabindex="0" aria-label="${esc(k.name)} posts">${figs}</div>
+      <div class="ctrl"><button class="pv" aria-label="Previous">‹</button><button class="nx" aria-label="Next">›</button><small>${k.posts.length} posts</small></div>
+    </div>
+  </article>`}).join('');
+
+for(const g of document.querySelectorAll('.gal')){
+  const t=g.querySelector('.track');
+  const step=d=>{const b=t.querySelector('button');t.scrollBy({left:d*((b?b.offsetWidth:260)+16),behavior:'smooth'})};
+  g.querySelector('.pv').addEventListener('click',()=>step(-1));
+  g.querySelector('.nx').addEventListener('click',()=>step(1));
+  t.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+
+const lb=document.getElementById('lb'),li=document.getElementById('lbI');let cur=0,last=null;
+const show=n=>{cur=(n+all.length)%all.length;li.src=all[cur].src;li.alt=all[cur].alt};
+document.getElementById('cases').addEventListener('click',e=>{const b=e.target.closest('button[data-n]');if(!b)return;last=b;show(+b.dataset.n);lb.classList.add('on');document.getElementById('lbX').focus()});
+const close=()=>{lb.classList.remove('on');if(last)last.focus()};
+document.getElementById('lbX').addEventListener('click',close);
+document.getElementById('lbP').addEventListener('click',()=>show(cur-1));
+document.getElementById('lbN').addEventListener('click',()=>show(cur+1));
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+}
+</script>
+</body>
+</html>
